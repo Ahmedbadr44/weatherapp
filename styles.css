@@ -1,0 +1,25 @@
+body{
+  background: #eeedec;
+  letter-spacing: 0.2em;
+  font-size: 0.8em;
+}
+.container{
+  max-width: 400px;
+}
+
+/* Compact input styles to minimize visual size */
+.change-location input {
+  padding: 0.35rem;
+  font-size: 0.9rem;
+  height: 2.2rem;
+  max-width: 300px;
+  margin: 0.25rem auto;
+  display: inline-block;
+}
+
+.change-location button {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.9rem;
+  height: 2.2rem;
+  margin-left: 0.5rem;
+}
